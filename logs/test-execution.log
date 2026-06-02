@@ -1,0 +1,792 @@
+2026-06-02 21:35:06.831 [main] INFO  Automation.Base.BaseTest - === Test Suite Started ===
+2026-06-02 21:35:07.504 [main] INFO  Automation.Base.BaseTest - Test method initialized
+2026-06-02 21:35:07.510 [main] INFO  Automation.Base.BaseTest - Starting test: createUser
+2026-06-02 21:35:12.110 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 21:35:12.122 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 21:35:12.122 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 21:35:12.124 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 21:35:12.124 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:05:19 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 21:35:12.153 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780416307559"
+}
+2026-06-02 21:35:12.153 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 21:35:12.153 [main] INFO  Automation.Base.BaseTest - Created user: caroline.aufderhar_1780416307844
+2026-06-02 21:35:12.153 [main] INFO  Automation.Base.BaseTest - Test completed successfully: createUser_Returns200
+2026-06-02 21:35:12.300 [main] ERROR org.testng.reporters.jq.Main - C:\Users\HARINI\RestAPIAutomatiom\target\surefire-reports\jquery-3.6.0.min.js
+java.nio.file.FileAlreadyExistsException: C:\Users\HARINI\RestAPIAutomatiom\target\surefire-reports\jquery-3.6.0.min.js
+	at sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:87) ~[?:?]
+	at sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103) ~[?:?]
+	at sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108) ~[?:?]
+	at sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:236) ~[?:?]
+	at java.nio.file.spi.FileSystemProvider.newOutputStream(FileSystemProvider.java:484) ~[?:?]
+	at java.nio.file.Files.newOutputStream(Files.java:228) ~[?:?]
+	at java.nio.file.Files.copy(Files.java:3160) ~[?:?]
+	at org.testng.reporters.jq.Main.generateReport(Main.java:95) ~[testng-7.6.1.jar:7.6.1]
+	at org.testng.TestNG.generateReports(TestNG.java:1134) ~[testng-7.6.1.jar:7.6.1]
+	at org.testng.TestNG.run(TestNG.java:1072) ~[testng-7.6.1.jar:7.6.1]
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:151) ~[surefire-testng-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:192) ~[surefire-testng-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:93) ~[surefire-testng-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:155) ~[surefire-testng-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:456) ~[surefire-booter-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:169) ~[surefire-booter-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:595) ~[surefire-booter-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:581) ~[surefire-booter-3.0.0-M7.jar:3.0.0-M7]
+2026-06-02 21:38:52.833 [main] INFO  Automation.Base.BaseTest - === Test Suite Started ===
+2026-06-02 21:38:53.500 [main] INFO  Automation.Base.BaseTest - Test method initialized
+2026-06-02 21:38:53.502 [main] INFO  Automation.Base.BaseTest - Starting test: createUser
+2026-06-02 21:38:53.897 [main] INFO  Automation.Routes.UserAPIRoutes - Calling POST: https://petstore.swagger.io/v2/user
+2026-06-02 21:38:56.828 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 21:38:56.844 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 21:38:56.844 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 21:38:56.844 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 21:38:56.844 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:09:04 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 21:38:56.860 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780416533572"
+}
+2026-06-02 21:38:56.860 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 21:38:56.860 [main] INFO  Automation.Base.BaseTest - Created user: gracia.oreilly_1780416533825
+2026-06-02 21:38:56.860 [main] INFO  Automation.Base.BaseTest - Test completed successfully: createUser_Returns200
+2026-06-02 21:38:56.950 [main] ERROR org.testng.reporters.jq.Main - C:\Users\HARINI\RestAPIAutomatiom\target\surefire-reports\jquery-3.6.0.min.js
+java.nio.file.FileAlreadyExistsException: C:\Users\HARINI\RestAPIAutomatiom\target\surefire-reports\jquery-3.6.0.min.js
+	at sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:87) ~[?:?]
+	at sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103) ~[?:?]
+	at sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108) ~[?:?]
+	at sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:236) ~[?:?]
+	at java.nio.file.spi.FileSystemProvider.newOutputStream(FileSystemProvider.java:484) ~[?:?]
+	at java.nio.file.Files.newOutputStream(Files.java:228) ~[?:?]
+	at java.nio.file.Files.copy(Files.java:3160) ~[?:?]
+	at org.testng.reporters.jq.Main.generateReport(Main.java:95) ~[testng-7.6.1.jar:7.6.1]
+	at org.testng.TestNG.generateReports(TestNG.java:1134) ~[testng-7.6.1.jar:7.6.1]
+	at org.testng.TestNG.run(TestNG.java:1072) ~[testng-7.6.1.jar:7.6.1]
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:151) ~[surefire-testng-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:192) ~[surefire-testng-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:93) ~[surefire-testng-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:155) ~[surefire-testng-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:456) ~[surefire-booter-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:169) ~[surefire-booter-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:595) ~[surefire-booter-3.0.0-M7.jar:3.0.0-M7]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:581) ~[surefire-booter-3.0.0-M7.jar:3.0.0-M7]
+2026-06-02 21:40:53.888 [main] INFO  Automation.Base.BaseTest - === Test Suite Started ===
+2026-06-02 21:40:55.011 [main] INFO  Automation.Base.BaseTest - Test method initialized
+2026-06-02 21:40:55.021 [main] INFO  Automation.Base.BaseTest - Starting test: createUser
+2026-06-02 21:40:55.530 [main] INFO  Automation.Routes.UserAPIRoutes - Calling POST: https://petstore.swagger.io/v2/user
+2026-06-02 21:40:59.937 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 21:40:59.960 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 21:40:59.960 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 21:40:59.960 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 21:40:59.960 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:11:07 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 21:41:00.003 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780416655089"
+}
+2026-06-02 21:41:00.004 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 21:41:00.004 [main] INFO  Automation.Base.BaseTest - Created user: jared.schaden_1780416655424
+2026-06-02 21:41:00.004 [main] INFO  Automation.Base.BaseTest - Test completed successfully: createUser_Returns200
+2026-06-02 22:01:41.690 [main] INFO  Automation.Base.BaseTest - === Test Suite Started ===
+2026-06-02 22:01:42.130 [main] INFO  Automation.Base.BaseTest - Test method initialized
+2026-06-02 22:01:42.130 [main] INFO  Automation.Base.BaseTest - Starting test: createUser
+2026-06-02 22:01:42.420 [main] INFO  Automation.Routes.UserAPIRoutes - Calling POST: https://petstore.swagger.io/v2/user
+2026-06-02 22:01:45.918 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:01:45.921 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:01:45.921 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:01:45.921 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:01:45.921 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:31:53 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:01:45.948 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780417902168"
+}
+2026-06-02 22:01:45.948 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:01:45.948 [main] INFO  Automation.Base.BaseTest - Created user: null
+2026-06-02 22:01:45.948 [main] INFO  Automation.Base.BaseTest - Test completed successfully: createUser_Returns200
+2026-06-02 22:01:45.948 [main] INFO  Automation.Base.BaseTest - Validating GET user by username: null
+2026-06-02 22:01:45.948 [main] INFO  Automation.Routes.UserAPIRoutes - Calling GET: https://petstore.swagger.io/v2/user/null
+2026-06-02 22:01:47.091 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 404
+2026-06-02 22:04:09.701 [main] INFO  Automation.Base.BaseTest - === Test Suite Started ===
+2026-06-02 22:04:10.673 [main] INFO  Automation.Base.BaseTest - Test method initialized
+2026-06-02 22:04:10.678 [main] INFO  Automation.Base.BaseTest - Starting test: createUser
+2026-06-02 22:04:11.069 [main] INFO  Automation.Routes.UserAPIRoutes - Calling POST: https://petstore.swagger.io/v2/user
+2026-06-02 22:04:14.474 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:04:14.476 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:04:14.476 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:04:14.476 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:04:14.490 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:34:22 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:04:14.522 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780418050728"
+}
+2026-06-02 22:04:14.522 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:04:14.525 [main] INFO  Automation.Base.BaseTest - Created user: franklyn.fay_1780418050972
+2026-06-02 22:04:14.525 [main] INFO  Automation.Base.BaseTest - Test completed successfully: createUser_Returns200
+2026-06-02 22:04:14.525 [main] INFO  Automation.Base.BaseTest - Validating GET user by username: franklyn.fay_1780418050972
+2026-06-02 22:04:14.526 [main] INFO  Automation.Routes.UserAPIRoutes - Calling GET: https://petstore.swagger.io/v2/user/franklyn.fay_1780418050972
+2026-06-02 22:04:15.697 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:04:15.697 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:04:15.697 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:04:15.697 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:04:15.697 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:34:23 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:04:15.697 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780418050728,
+    "username": "franklyn.fay_1780418050972",
+    "firstName": "Aubrey",
+    "lastName": "Ledner",
+    "email": "earnestine.witting@hotmail.com",
+    "password": "R908h3467JU&&gm",
+    "phone": "(759) 197-1584 x3411",
+    "userStatus": 1
+}
+2026-06-02 22:04:15.697 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:04:15.697 [main] INFO  Automation.Base.BaseTest - Validation completed successfully for username: franklyn.fay_1780418050972
+2026-06-02 22:06:54.111 [main] INFO  Automation.Base.BaseTest - === Test Suite Started ===
+2026-06-02 22:06:54.644 [main] INFO  Automation.Base.BaseTest - Test method initialized
+2026-06-02 22:06:54.644 [main] INFO  Automation.Base.BaseTest - Starting test: createUser
+2026-06-02 22:06:55.019 [main] INFO  Automation.Routes.UserAPIRoutes - Calling POST: https://petstore.swagger.io/v2/user
+2026-06-02 22:06:59.426 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:06:59.440 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:06:59.440 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:06:59.440 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:06:59.440 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:37:07 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:06:59.476 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780418214678"
+}
+2026-06-02 22:06:59.476 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:06:59.476 [main] INFO  Automation.Base.BaseTest - Created user: chanell.kutch_1780418214925
+2026-06-02 22:06:59.476 [main] INFO  Automation.Base.BaseTest - Test completed successfully: createUser_Returns200
+2026-06-02 22:06:59.476 [main] INFO  Automation.Base.BaseTest - Validating GET user by username: chanell.kutch_1780418214925
+2026-06-02 22:06:59.476 [main] INFO  Automation.Routes.UserAPIRoutes - Calling GET: https://petstore.swagger.io/v2/user/chanell.kutch_1780418214925
+2026-06-02 22:07:00.676 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:07:00.676 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:07:00.676 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:07:00.676 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:07:00.676 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:37:08 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:07:00.690 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780418214678,
+    "username": "chanell.kutch_1780418214925",
+    "firstName": "Wesley",
+    "lastName": "Leffler",
+    "email": "emmie.hansen@yahoo.com",
+    "password": "tu@L93BpL#@*C",
+    "phone": "1-492-020-6272 x6120",
+    "userStatus": 1
+}
+2026-06-02 22:07:00.691 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:07:00.692 [main] INFO  Automation.Base.BaseTest - Validation completed successfully for username: chanell.kutch_1780418214925
+2026-06-02 22:07:00.692 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:07:00.692 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:07:00.693 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:37:08 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:07:00.693 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780418214678,
+    "username": "chanell.kutch_1780418214925",
+    "firstName": "Wesley",
+    "lastName": "Leffler",
+    "email": "emmie.hansen@yahoo.com",
+    "password": "tu@L93BpL#@*C",
+    "phone": "1-492-020-6272 x6120",
+    "userStatus": 1
+}
+2026-06-02 22:07:00.693 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:08:31.121 [main] INFO  Automation.Base.BaseTest - === Test Suite Started ===
+2026-06-02 22:08:31.590 [main] INFO  Automation.Base.BaseTest - Test method initialized
+2026-06-02 22:08:31.596 [main] INFO  Automation.Base.BaseTest - Starting test: createUser
+2026-06-02 22:08:31.877 [main] INFO  Automation.Routes.UserAPIRoutes - Calling POST: https://petstore.swagger.io/v2/user
+2026-06-02 22:08:34.737 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:08:34.756 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:08:34.756 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:08:34.756 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:08:34.756 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:38:42 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:08:34.772 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780418311626"
+}
+2026-06-02 22:08:34.772 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:08:34.772 [main] INFO  Automation.Base.BaseTest - Created user: jeremy.rosenbaum_1780418311801
+2026-06-02 22:08:34.772 [main] INFO  Automation.Base.BaseTest - Test completed successfully: createUser_Returns200
+2026-06-02 22:08:34.772 [main] INFO  Automation.Base.BaseTest - Validating GET user by username: jeremy.rosenbaum_1780418311801
+2026-06-02 22:08:34.772 [main] INFO  Automation.Routes.UserAPIRoutes - Calling GET: https://petstore.swagger.io/v2/user/jeremy.rosenbaum_1780418311801
+2026-06-02 22:08:36.572 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:08:36.572 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:08:36.572 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:08:36.572 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:08:36.572 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:38:44 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:08:36.572 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780418311626,
+    "username": "jeremy.rosenbaum_1780418311801",
+    "firstName": "Mi",
+    "lastName": "Green",
+    "email": "harley.hessel@yahoo.com",
+    "password": "x5kIxtZsSBov&",
+    "phone": "1-833-455-8627",
+    "userStatus": 1
+}
+2026-06-02 22:08:36.572 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:08:36.572 [main] INFO  Automation.Base.BaseTest - Validation completed successfully for username: jeremy.rosenbaum_1780418311801
+2026-06-02 22:08:36.572 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:08:36.572 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:08:36.572 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:38:44 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:08:36.572 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780418311626,
+    "username": "jeremy.rosenbaum_1780418311801",
+    "firstName": "Mi",
+    "lastName": "Green",
+    "email": "harley.hessel@yahoo.com",
+    "password": "x5kIxtZsSBov&",
+    "phone": "1-833-455-8627",
+    "userStatus": 1
+}
+2026-06-02 22:08:36.572 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:21:07.322 [main] INFO  Automation.Base.BaseTest - === Test Suite Started ===
+2026-06-02 22:21:07.946 [main] INFO  Automation.Base.BaseTest - Test method initialized
+2026-06-02 22:21:07.953 [main] INFO  Automation.Base.BaseTest - Starting test: createUser
+2026-06-02 22:21:08.300 [main] INFO  Automation.Routes.UserAPIRoutes - Calling POST: https://petstore.swagger.io/v2/user
+2026-06-02 22:21:11.394 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:21:11.403 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:21:11.403 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:21:11.403 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:21:11.403 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:51:19 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:21:11.423 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780419068002"
+}
+2026-06-02 22:21:11.423 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:21:11.423 [main] INFO  Automation.Base.BaseTest - Created user: ruthe.johnson_1780419068226
+2026-06-02 22:21:11.423 [main] INFO  Automation.Base.BaseTest - Test completed successfully: createUser_Returns200
+2026-06-02 22:21:11.423 [main] INFO  Automation.Base.BaseTest - Validating GET user by username: ruthe.johnson_1780419068226
+2026-06-02 22:21:11.423 [main] INFO  Automation.Routes.UserAPIRoutes - Calling GET: https://petstore.swagger.io/v2/user/ruthe.johnson_1780419068226
+2026-06-02 22:21:12.616 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:21:12.616 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:21:12.616 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:21:12.616 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:21:12.616 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:51:20 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:21:12.616 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780419068002,
+    "username": "ruthe.johnson_1780419068226",
+    "firstName": "Tory",
+    "lastName": "Fritsch",
+    "email": "lane.weimann@yahoo.com",
+    "password": "FHlK905#9GEUh$",
+    "phone": "018.475.5342 x6550",
+    "userStatus": 1
+}
+2026-06-02 22:21:12.616 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:21:12.616 [main] INFO  Automation.Base.BaseTest - Validation completed successfully for username: ruthe.johnson_1780419068226
+2026-06-02 22:21:12.616 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:21:12.616 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:21:12.616 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 16:51:20 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:21:12.629 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780419068002,
+    "username": "ruthe.johnson_1780419068226",
+    "firstName": "Tory",
+    "lastName": "Fritsch",
+    "email": "lane.weimann@yahoo.com",
+    "password": "FHlK905#9GEUh$",
+    "phone": "018.475.5342 x6550",
+    "userStatus": 1
+}
+2026-06-02 22:21:12.629 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:31:16.041 [main] INFO  Automation.Base.BaseTest - === Test Suite Started ===
+2026-06-02 22:31:16.652 [main] INFO  Automation.Base.BaseTest - Test method initialized
+2026-06-02 22:31:16.656 [main] INFO  Automation.Base.BaseTest - Starting test: createUser
+2026-06-02 22:31:17.002 [main] INFO  Automation.Routes.UserAPIRoutes - Calling POST: https://petstore.swagger.io/v2/user
+2026-06-02 22:31:20.427 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:31:20.434 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:31:20.434 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:31:20.434 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:31:20.434 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:01:28 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:31:20.453 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780419676696"
+}
+2026-06-02 22:31:20.455 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:31:20.455 [main] INFO  Automation.Base.BaseTest - Created user: luciano.schultz_1780419676932
+2026-06-02 22:31:20.455 [main] INFO  Automation.Base.BaseTest - Test completed successfully: createUser_Returns200
+2026-06-02 22:31:20.455 [main] INFO  Automation.Base.BaseTest - Validating GET user by username: luciano.schultz_1780419676932
+2026-06-02 22:31:20.455 [main] INFO  Automation.Routes.UserAPIRoutes - Calling GET: https://petstore.swagger.io/v2/user/luciano.schultz_1780419676932
+2026-06-02 22:31:22.143 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:31:22.143 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:31:22.143 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:31:22.143 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:31:22.143 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:01:29 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:31:22.143 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780419676696,
+    "username": "luciano.schultz_1780419676932",
+    "firstName": "Hal",
+    "lastName": "Labadie",
+    "email": "len.connelly@yahoo.com",
+    "password": "INn$33s#kK!",
+    "phone": "1-962-955-7839 x64195",
+    "userStatus": 1
+}
+2026-06-02 22:31:22.143 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:31:22.143 [main] INFO  Automation.Base.BaseTest - Validation completed successfully for username: luciano.schultz_1780419676932
+2026-06-02 22:31:22.143 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:31:22.143 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:31:22.143 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:01:29 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:31:22.143 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780419676696,
+    "username": "luciano.schultz_1780419676932",
+    "firstName": "Hal",
+    "lastName": "Labadie",
+    "email": "len.connelly@yahoo.com",
+    "password": "INn$33s#kK!",
+    "phone": "1-962-955-7839 x64195",
+    "userStatus": 1
+}
+2026-06-02 22:31:22.143 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:31:22.529 [main] INFO  Automation.Base.BaseTest - Updating user by username: luciano.schultz_1780419676932
+2026-06-02 22:31:22.529 [main] INFO  Automation.Routes.UserAPIRoutes - Calling PUT: https://petstore.swagger.io/v2/user/luciano.schultz_1780419676932
+2026-06-02 22:31:25.356 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:31:25.356 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:31:25.356 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:31:25.356 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:31:25.356 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:01:33 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:31:25.356 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780419676696"
+}
+2026-06-02 22:31:25.356 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:31:25.356 [main] INFO  Automation.Base.BaseTest - Update completed successfully for username: luciano.schultz_1780419676932
+2026-06-02 22:32:35.972 [main] INFO  Automation.Base.BaseTest - === Test Suite Started ===
+2026-06-02 22:32:36.343 [main] INFO  Automation.Base.BaseTest - Test method initialized
+2026-06-02 22:32:36.360 [main] INFO  Automation.Base.BaseTest - Starting test: createUser
+2026-06-02 22:32:36.583 [main] INFO  Automation.Routes.UserAPIRoutes - Calling POST: https://petstore.swagger.io/v2/user
+2026-06-02 22:32:39.438 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:32:39.449 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:32:39.449 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:32:39.449 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:32:39.449 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:02:47 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:32:39.462 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780419756392"
+}
+2026-06-02 22:32:39.462 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:32:39.462 [main] INFO  Automation.Base.BaseTest - Created user: cassi.hahn_1780419756537
+2026-06-02 22:32:39.462 [main] INFO  Automation.Base.BaseTest - Test completed successfully: createUser_Returns200
+2026-06-02 22:32:39.462 [main] INFO  Automation.Base.BaseTest - Validating GET user by username: cassi.hahn_1780419756537
+2026-06-02 22:32:39.462 [main] INFO  Automation.Routes.UserAPIRoutes - Calling GET: https://petstore.swagger.io/v2/user/cassi.hahn_1780419756537
+2026-06-02 22:32:40.763 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:32:40.763 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:32:40.763 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:32:40.763 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:32:40.763 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:02:48 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:32:40.763 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780419756392,
+    "username": "cassi.hahn_1780419756537",
+    "firstName": "Roscoe",
+    "lastName": "Kuhic",
+    "email": "delcie.bechtelar@gmail.com",
+    "password": "Z%HtX7&e3tVh",
+    "phone": "445-964-5668 x1680",
+    "userStatus": 1
+}
+2026-06-02 22:32:40.763 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:32:40.763 [main] INFO  Automation.Base.BaseTest - Validation completed successfully for username: cassi.hahn_1780419756537
+2026-06-02 22:32:40.763 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:32:40.763 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:32:40.763 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:02:48 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:32:40.763 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780419756392,
+    "username": "cassi.hahn_1780419756537",
+    "firstName": "Roscoe",
+    "lastName": "Kuhic",
+    "email": "delcie.bechtelar@gmail.com",
+    "password": "Z%HtX7&e3tVh",
+    "phone": "445-964-5668 x1680",
+    "userStatus": 1
+}
+2026-06-02 22:32:40.763 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:32:41.152 [main] INFO  Automation.Base.BaseTest - Updating user by username: cassi.hahn_1780419756537
+2026-06-02 22:32:41.152 [main] INFO  Automation.Routes.UserAPIRoutes - Calling PUT: https://petstore.swagger.io/v2/user/cassi.hahn_1780419756537
+2026-06-02 22:32:42.336 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:32:42.336 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:32:42.336 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:32:42.337 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:32:42.337 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:02:50 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:32:42.337 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780419756392"
+}
+2026-06-02 22:32:42.337 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:32:42.337 [main] INFO  Automation.Base.BaseTest - Update completed successfully for username: cassi.hahn_1780419756537
+2026-06-02 22:32:42.337 [main] INFO  Automation.Base.BaseTest - Validating GET user by username: cassi.hahn_1780419756537
+2026-06-02 22:32:42.340 [main] INFO  Automation.Routes.UserAPIRoutes - Calling GET: https://petstore.swagger.io/v2/user/cassi.hahn_1780419756537
+2026-06-02 22:32:43.529 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:32:43.529 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:32:43.529 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:32:43.531 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:32:43.531 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:02:51 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:32:43.533 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780419756392,
+    "username": "cassi.hahn_1780419756537",
+    "firstName": "Roscoe",
+    "lastName": "Kuhic",
+    "email": "delcie.bechtelar@gmail.com_updated",
+    "password": "Z%HtX7&e3tVh",
+    "phone": "445-964-5668 x1680",
+    "userStatus": 1
+}
+2026-06-02 22:32:43.533 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:32:43.533 [main] INFO  Automation.Base.BaseTest - Validation completed successfully for username: cassi.hahn_1780419756537
+2026-06-02 22:32:43.533 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:32:43.533 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:32:43.533 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:02:51 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:32:43.533 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780419756392,
+    "username": "cassi.hahn_1780419756537",
+    "firstName": "Roscoe",
+    "lastName": "Kuhic",
+    "email": "delcie.bechtelar@gmail.com_updated",
+    "password": "Z%HtX7&e3tVh",
+    "phone": "445-964-5668 x1680",
+    "userStatus": 1
+}
+2026-06-02 22:32:43.533 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:38:38.351 [main] INFO  Automation.Base.BaseTest - === Test Suite Started ===
+2026-06-02 22:38:38.839 [main] INFO  Automation.Base.BaseTest - Test method initialized
+2026-06-02 22:38:38.844 [main] INFO  Automation.Base.BaseTest - Starting test: createUser
+2026-06-02 22:38:39.139 [main] INFO  Automation.Routes.UserAPIRoutes - Calling POST: https://petstore.swagger.io/v2/user
+2026-06-02 22:38:42.422 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:38:42.427 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:38:42.429 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:38:42.429 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:38:42.430 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:08:50 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:38:42.448 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780420118886"
+}
+2026-06-02 22:38:42.448 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:38:42.448 [main] INFO  Automation.Base.BaseTest - Created user: christian.larkin_1780420119069
+2026-06-02 22:38:42.448 [main] INFO  Automation.Base.BaseTest - Test completed successfully: createUser_Returns200
+2026-06-02 22:38:42.448 [main] INFO  Automation.Base.BaseTest - Validating GET user by username: christian.larkin_1780420119069
+2026-06-02 22:38:42.449 [main] INFO  Automation.Routes.UserAPIRoutes - Calling GET: https://petstore.swagger.io/v2/user/christian.larkin_1780420119069
+2026-06-02 22:38:43.642 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:38:43.643 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:38:43.643 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:38:43.643 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:38:43.643 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:08:51 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:38:43.645 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780420118886,
+    "username": "christian.larkin_1780420119069",
+    "firstName": "Tera",
+    "lastName": "Abernathy",
+    "email": "darrin.west@hotmail.com",
+    "password": "0*Cj5TL3ZO",
+    "phone": "178-805-7240",
+    "userStatus": 1
+}
+2026-06-02 22:38:43.645 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:38:43.645 [main] INFO  Automation.Base.BaseTest - Validation completed successfully for username: christian.larkin_1780420119069
+2026-06-02 22:38:43.645 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:38:43.645 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:38:43.646 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:08:51 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:38:43.646 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780420118886,
+    "username": "christian.larkin_1780420119069",
+    "firstName": "Tera",
+    "lastName": "Abernathy",
+    "email": "darrin.west@hotmail.com",
+    "password": "0*Cj5TL3ZO",
+    "phone": "178-805-7240",
+    "userStatus": 1
+}
+2026-06-02 22:38:43.646 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:38:44.259 [main] INFO  Automation.Base.BaseTest - Updating user by username: christian.larkin_1780420119069
+2026-06-02 22:38:44.260 [main] INFO  Automation.Routes.UserAPIRoutes - Calling PUT: https://petstore.swagger.io/v2/user/christian.larkin_1780420119069
+2026-06-02 22:38:45.420 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:38:45.421 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:38:45.421 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:38:45.422 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:38:45.422 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:08:53 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:38:45.423 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "1780420118886"
+}
+2026-06-02 22:38:45.423 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:38:45.423 [main] INFO  Automation.Base.BaseTest - Update completed successfully for username: christian.larkin_1780420119069
+2026-06-02 22:38:45.423 [main] INFO  Automation.Base.BaseTest - Validating GET user by username: christian.larkin_1780420119069
+2026-06-02 22:38:45.424 [main] INFO  Automation.Routes.UserAPIRoutes - Calling GET: https://petstore.swagger.io/v2/user/christian.larkin_1780420119069
+2026-06-02 22:38:46.635 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:38:46.636 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:38:46.636 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:38:46.636 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:38:46.636 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:08:54 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:38:46.637 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780420118886,
+    "username": "christian.larkin_1780420119069",
+    "firstName": "Tera",
+    "lastName": "Abernathy",
+    "email": "darrin.west@hotmail.com_updated",
+    "password": "0*Cj5TL3ZO",
+    "phone": "178-805-7240",
+    "userStatus": 1
+}
+2026-06-02 22:38:46.637 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:38:46.637 [main] INFO  Automation.Base.BaseTest - Validation completed successfully for username: christian.larkin_1780420119069
+2026-06-02 22:38:46.637 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:38:46.637 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:38:46.637 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:08:54 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:38:46.638 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "id": 1780420118886,
+    "username": "christian.larkin_1780420119069",
+    "firstName": "Tera",
+    "lastName": "Abernathy",
+    "email": "darrin.west@hotmail.com_updated",
+    "password": "0*Cj5TL3ZO",
+    "phone": "178-805-7240",
+    "userStatus": 1
+}
+2026-06-02 22:38:46.638 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:38:46.645 [main] INFO  Automation.Base.BaseTest - Deleting user by username: christian.larkin_1780420119069
+2026-06-02 22:38:46.645 [main] INFO  Automation.Routes.UserAPIRoutes - Calling DELETE: https://petstore.swagger.io/v2/user/christian.larkin_1780420119069
+2026-06-02 22:38:47.786 [main] INFO  Automation.Utilities.ResponseValidator - Validating Status Code. Expected: 200, Actual: 200
+2026-06-02 22:38:47.787 [main] INFO  Automation.Utilities.ResponseValidator - Response validation: Body is not empty
+2026-06-02 22:38:47.787 [main] INFO  Automation.Utilities.ResponseValidator - === Full Response ===
+2026-06-02 22:38:47.788 [main] INFO  Automation.Utilities.ResponseValidator - Status Code: 200
+2026-06-02 22:38:47.788 [main] INFO  Automation.Utilities.ResponseValidator - Headers: Date=Tue, 02 Jun 2026 17:08:55 GMT
+Content-Type=application/json
+Transfer-Encoding=chunked
+Connection=keep-alive
+Access-Control-Allow-Origin=*
+Access-Control-Allow-Methods=GET, POST, DELETE, PUT
+Access-Control-Allow-Headers=Content-Type, api_key, Authorization
+Server=Jetty(9.2.9.v20150224)
+2026-06-02 22:38:47.789 [main] INFO  Automation.Utilities.ResponseValidator - Body: {
+    "code": 200,
+    "type": "unknown",
+    "message": "christian.larkin_1780420119069"
+}
+2026-06-02 22:38:47.789 [main] INFO  Automation.Utilities.ResponseValidator - ====================
+2026-06-02 22:38:47.789 [main] INFO  Automation.Base.BaseTest - Deletion completed successfully for username: christian.larkin_1780420119069

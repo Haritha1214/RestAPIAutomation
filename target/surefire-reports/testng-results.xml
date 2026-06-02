@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-02T22:38:38 IST" name="Surefire suite" finished-at="2026-06-02T22:38:47 IST" duration-ms="9436">
+    <groups>
+    </groups>
+    <test started-at="2026-06-02T22:38:38 IST" name="Surefire test" finished-at="2026-06-02T22:38:47 IST" duration-ms="9436">
+      <class name="Automation.Tests.UserTests">
+        <test-method is-config="true" signature="setupSuite()[pri:0, instance:Automation.Tests.UserTests@4152d38d]" started-at="2026-06-02T22:38:38 IST" name="setupSuite" finished-at="2026-06-02T22:38:38 IST" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupSuite -->
+        <test-method is-config="true" signature="setupTest()[pri:0, instance:Automation.Tests.UserTests@4152d38d]" started-at="2026-06-02T22:38:38 IST" name="setupTest" finished-at="2026-06-02T22:38:38 IST" duration-ms="447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="createUser()[pri:0, instance:Automation.Tests.UserTests@4152d38d]" started-at="2026-06-02T22:38:38 IST" name="createUser" description="Test to verify user creation via POST /user" finished-at="2026-06-02T22:38:47 IST" duration-ms="8949" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser -->
+      </class> <!-- Automation.Tests.UserTests -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
